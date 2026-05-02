@@ -1,0 +1,48 @@
+# ─────────────────────────────────────────────────────────
+# ARIS - Dependencias del proyecto
+# Instalar con: pip install -r requirements.txt
+# ─────────────────────────────────────────────────────────
+
+# ── Bot de Telegram ──────────────────────────────────────
+python-telegram-bot==21.9       # Bot de Telegram (version 20+ requerida para async)
+
+# ── Servidor Web ─────────────────────────────────────────
+fastapi==0.115.6
+uvicorn[standard]==0.32.1       # ASGI server
+python-multipart==0.0.20        # Para uploads de archivos
+
+# ── Base de datos ────────────────────────────────────────
+sqlalchemy==2.0.36
+# Para Supabase (produccion), agrega:
+# psycopg2-binary==2.9.10       # Driver PostgreSQL
+
+# ── IA de Vision (YOLOv8) ────────────────────────────────
+ultralytics==8.3.58             # YOLOv8 de Ultralytics
+# torch y torchvision se instalan automaticamente con ultralytics
+opencv-python-headless==4.10.0.84  # Procesamiento de imagenes (headless = sin GUI)
+numpy==1.26.4
+
+# ── IA Conversacional (LLM) ──────────────────────────────
+anthropic==0.40.0               # Claude API (Anthropic)
+# google-generativeai==0.8.4    # Alternativa: Gemini (descomenta si usas Google)
+
+# ── Configuracion ────────────────────────────────────────
+python-dotenv==1.0.1            # Cargar variables de .env
+
+# ── Utilidades ───────────────────────────────────────────
+Pillow==11.0.0                  # Procesamiento de imagenes
+httpx==0.28.1                   # Cliente HTTP async (usado internamente)
+aiofiles==24.1.0                # Operaciones de archivos async
+
+# ─────────────────────────────────────────────────────────
+# Notas de instalacion:
+# ─────────────────────────────────────────────────────────
+# PyTorch (CPU, recomendado para Cloud Run gratuito):
+#   pip install torch torchvision --index-url https://download.pytorch.org/whl/cpu
+#
+# PyTorch (GPU, para entrenamiento local):
+#   pip install torch torchvision --index-url https://download.pytorch.org/whl/cu121
+#
+# Si tienes problemas con ultralytics en Cloud Run:
+#   pip install ultralytics --no-deps
+#   pip install torch torchvision --index-url https://download.pytorch.org/whl/cpu

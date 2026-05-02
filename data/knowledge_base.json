@@ -1,0 +1,271 @@
+{
+  "plagas": {
+    "pugon": {
+      "nombre_cientifico": "Aphididae",
+      "nombre_comun": "Pugon",
+      "emoji": "🐛",
+      "cultivos_afectados": ["limon", "cana de azucar", "pina"],
+      "sintomas_visuales": [
+        "Colonias de insectos pequenos (verdes, negros o amarillos) en enves de hojas",
+        "Hojas rizadas, deformadas o con superficie pegajosa (melaza)",
+        "Puntos amarillentos o blanquecinos en la lamina foliar",
+        "Presencia de hormigas subiendo por el tallo (se alimentan de melaza)"
+      ],
+      "nivel_urgencia": "MEDIA",
+      "dias_para_actuar": 7,
+      "tratamientos_organicos": [
+        {
+          "nombre": "Jabon potasico (Jabon de Castilla)",
+          "preparacion": "Disolver 5 ml de jabon liquido sin perfume en 1 litro de agua.",
+          "aplicacion": "Pulverizar directamente sobre las colonias, especialmente en el enves de las hojas.",
+          "frecuencia": "Cada 3-4 dias hasta eliminar las colonias.",
+          "mejor_hora": "Al amanecer o al atardecer para evitar quemaduras por sol."
+        },
+        {
+          "nombre": "Extracto de ajo y chile",
+          "preparacion": "Licuar 5 dientes de ajo + 2 chiles de arbol + 1 litro de agua. Colar y dejar reposar 24h.",
+          "aplicacion": "Diluir al 10% (100 ml en 900 ml de agua) y pulverizar sobre planta completa.",
+          "frecuencia": "2 veces por semana durante 2 semanas.",
+          "mejor_hora": "En la manana temprano."
+        },
+        {
+          "nombre": "Control biologico con mariquitas",
+          "preparacion": "Recolectar mariquitas (Coccinellidae) de otras plantas o adquirirlas en viveros.",
+          "aplicacion": "Liberar 10-20 mariquitas por planta afectada en la tarde.",
+          "frecuencia": "Una sola aplicacion, se reproducen solos.",
+          "mejor_hora": "Al atardecer cuando las temperaturas bajan."
+        }
+      ],
+      "que_no_hacer": [
+        "NO aplicar insecticidas sistemicos en fase inicial, dana insectos beneficos",
+        "NO mojar la planta con agua a presion alta, puede esparcir el pugon",
+        "NO fumigar en las horas de sol intenso (10am-2pm)"
+      ],
+      "indicadores_mejoria": "Reduccion visible de colonias en 5-7 dias. Hojas nuevas sin deformacion.",
+      "cuando_escalar": "Si despues de 15 dias persiste, considerar imidacloprid sistemico (ultima opcion)."
+    },
+    "roya": {
+      "nombre_cientifico": "Hemileia vastatrix",
+      "nombre_comun": "Roya del cafe / Roya citrica",
+      "emoji": "🍂",
+      "cultivos_afectados": ["cafe", "limon"],
+      "sintomas_visuales": [
+        "Manchas amarillas o verde-palido en el haz de la hoja",
+        "Polvo anaranjado o marron en el enves de la hoja (esporas del hongo)",
+        "Caida prematura de hojas en casos avanzados",
+        "Ramas defoliadas con frutos expuestos al sol"
+      ],
+      "nivel_urgencia": "ALTA",
+      "dias_para_actuar": 3,
+      "tratamientos_organicos": [
+        {
+          "nombre": "Caldo bordelés (Sulfato de cobre + Cal)",
+          "preparacion": "Disolver 100g de sulfato de cobre en 5L de agua + 100g de cal apagada en otros 5L. Mezclar lentamente.",
+          "aplicacion": "Pulverizar toda la planta hasta que gotee, cubriendo especialmente el enves.",
+          "frecuencia": "Cada 15 dias de forma preventiva; cada 7 dias si hay infeccion activa.",
+          "mejor_hora": "En la manana, evitando lluvia las proximas 6 horas."
+        },
+        {
+          "nombre": "Bicarbonato de sodio",
+          "preparacion": "Disolver 10g de bicarbonato + 1 ml de aceite vegetal en 1 litro de agua.",
+          "aplicacion": "Pulverizar sobre hojas afectadas y las vecinas como prevencion.",
+          "frecuencia": "2-3 veces por semana.",
+          "mejor_hora": "Al amanecer o cuando nublado."
+        },
+        {
+          "nombre": "Trichoderma harzianum (control biologico)",
+          "preparacion": "Adquirir producto comercial con Trichoderma. Preparar segun etiqueta.",
+          "aplicacion": "Aplicar al suelo alrededor de la planta y en hojas.",
+          "frecuencia": "Una vez cada 3 semanas como prevencion.",
+          "mejor_hora": "Al atardecer, evitar radiacion solar directa."
+        }
+      ],
+      "que_no_hacer": [
+        "NO regar por aspersion en plantas enfermas, el agua esparce las esporas",
+        "NO trabajar en plantas enfermas con herramientas sin desinfectar",
+        "NO dejar hojas caidas bajo la planta, recogerlas y quemarlas"
+      ],
+      "indicadores_mejoria": "Detenccion de nuevas manchas en 7-10 dias. Color verde en hojas nuevas.",
+      "cuando_escalar": "Si avanza mas del 40% del follaje, aplicar fungicida sistemico (trifloxistrobina)."
+    },
+    "mosca_pinta": {
+      "nombre_cientifico": "Aeneolamia spp. / Prosapia spp.",
+      "nombre_comun": "Mosca Pinta / Salivazo",
+      "emoji": "🦟",
+      "cultivos_afectados": ["cana de azucar"],
+      "sintomas_visuales": [
+        "Espuma blanca (parecida a saliva) en la base de los tallos y vaina foliar",
+        "Hojas con rayas amarillas o rojizas que avanzan de la punta hacia la base",
+        "Plantas jovenes con marchitamiento generalizado",
+        "Presencia del insecto adulto: negro con manchas rojas o naranjas"
+      ],
+      "nivel_urgencia": "ALTA",
+      "dias_para_actuar": 3,
+      "tratamientos_organicos": [
+        {
+          "nombre": "Metarhizium anisopliae (hongo entomopatogeno)",
+          "preparacion": "Adquirir producto comercial con M. anisopliae (1x10^8 conidias/ml). Preparar segun etiqueta.",
+          "aplicacion": "Pulverizar suelo alrededor de los tallos y la base de las plantas en las primeras horas del dia.",
+          "frecuencia": "Cada 15 dias durante la temporada de lluvias (julio-octubre).",
+          "mejor_hora": "Muy temprano en la manana (6-8am), con humedad alta."
+        },
+        {
+          "nombre": "Beauveria bassiana (hongo entomopatogeno)",
+          "preparacion": "Producto comercial a 1x10^8 UFC/ml.",
+          "aplicacion": "Aplicar en suelo humedo donde se encuentran las ninfas.",
+          "frecuencia": "Cada 20 dias como control preventivo.",
+          "mejor_hora": "Manana temprano o despues de lluvia."
+        },
+        {
+          "nombre": "Manejo cultural: control de maleza",
+          "preparacion": "No requiere preparacion.",
+          "aplicacion": "Cortar y retirar maleza alrededor de la cana, especialmente zacates hospederos.",
+          "frecuencia": "Revision semanal durante julio-octubre.",
+          "mejor_hora": "Cualquier hora."
+        }
+      ],
+      "que_no_hacer": [
+        "NO aplicar insecticidas en epoca de florecimiento de plantas companeras",
+        "NO quemar el rastrojo sin control, destruye enemigos naturales",
+        "NO regar en exceso, la humedad alta favorece la reproduccion"
+      ],
+      "indicadores_mejoria": "Reduccion de espuma visible en 10-15 dias. Sin amarillamiento nuevo.",
+      "cuando_escalar": "Si supera el 20% de tallos afectados, aplicar imidacloprid granulado al suelo."
+    },
+    "cochinilla_harinosa": {
+      "nombre_cientifico": "Pseudococcus spp. / Dysmicoccus spp.",
+      "nombre_comun": "Cochinilla Harinosa",
+      "emoji": "🤍",
+      "cultivos_afectados": ["pina", "limon"],
+      "sintomas_visuales": [
+        "Masas blancas algodonosas en axilas de hojas, raices y frutos",
+        "Filamentos blancos cerosos cubriendo insectos de 2-5mm",
+        "Hojas con manchas amarillas o decoloracion generalizada",
+        "Frutos deformados o con superficie pegajosa"
+      ],
+      "nivel_urgencia": "MEDIA",
+      "dias_para_actuar": 10,
+      "tratamientos_organicos": [
+        {
+          "nombre": "Alcohol isopropilico con algodon",
+          "preparacion": "Alcohol farmaceutico al 70%, sin diluir.",
+          "aplicacion": "Aplicar con un algodon directamente sobre cada colonia visible.",
+          "frecuencia": "Revisar y aplicar cada 3-4 dias hasta eliminar colonias.",
+          "mejor_hora": "Cualquier hora del dia."
+        },
+        {
+          "nombre": "Jabon potasico + aceite de neem",
+          "preparacion": "5ml de jabon liquido + 5ml de aceite de neem en 1 litro de agua tibia.",
+          "aplicacion": "Pulverizar toda la planta enfocando en colonias y zonas con espuma.",
+          "frecuencia": "2 veces por semana durante 3 semanas.",
+          "mejor_hora": "Al amanecer o al atardecer."
+        },
+        {
+          "nombre": "Liberacion de Cryptolaemus montrouzieri",
+          "preparacion": "Adquirir en laboratorio biologico. Son escarabajos predadores de cochinilla.",
+          "aplicacion": "Liberar 5-10 adultos por planta afectada.",
+          "frecuencia": "Una liberacion, se establecen si hay alimento.",
+          "mejor_hora": "Al atardecer."
+        }
+      ],
+      "que_no_hacer": [
+        "NO aplicar agua a presion, esparce los insectos y las ceras",
+        "NO omitir la revision de raices superficiales",
+        "NO dejar plantas infestadas cerca de sanas sin barrera"
+      ],
+      "indicadores_mejoria": "Reduccion de masas blancas en 7-10 dias. Hojas nuevas limpias.",
+      "cuando_escalar": "Si colonias persisten en raices, aplicar clorpirifos al suelo con supervision tecnica."
+    },
+    "manchas_foliares_hongos": {
+      "nombre_cientifico": "Colletotrichum spp. / Alternaria spp.",
+      "nombre_comun": "Antracnosis / Manchas Foliares Fungosas",
+      "emoji": "🍃",
+      "cultivos_afectados": ["limon", "pina", "cana de azucar"],
+      "sintomas_visuales": [
+        "Manchas circulares o irregulares de color cafe, negro o gris en hojas",
+        "Borde amarillo alrededor de las manchas (halo clorotic)",
+        "Manchas con centro seco que se desprende dejando agujeros",
+        "En frutos: manchas oscuras hundidas, especialmente en zonas danadas"
+      ],
+      "nivel_urgencia": "MEDIA",
+      "dias_para_actuar": 7,
+      "tratamientos_organicos": [
+        {
+          "nombre": "Caldo sulfocalcico",
+          "preparacion": "Hervir 3 kg de cal apagada + 1 kg de azufre en 10L de agua por 1 hora. Colar al enfriar.",
+          "aplicacion": "Diluir 100ml en 10L de agua y pulverizar sobre planta enferma.",
+          "frecuencia": "Cada 10-15 dias.",
+          "mejor_hora": "Al amanecer o atardecer, nunca con calor intenso."
+        },
+        {
+          "nombre": "Extracto de cola de caballo (Equisetum)",
+          "preparacion": "Hervir 100g de cola de caballo seca en 1L de agua por 20 min. Colar y enfriar.",
+          "aplicacion": "Pulverizar sobre hojas y suelo alrededor de la planta.",
+          "frecuencia": "2 veces por semana como preventivo.",
+          "mejor_hora": "Manana temprano."
+        }
+      ],
+      "que_no_hacer": [
+        "NO regar por aspersion, la humedad en hojas favorece el hongo",
+        "NO dejar hojas enfermas caidas en el suelo",
+        "NO podar en dias lluviosos o con alta humedad"
+      ],
+      "indicadores_mejoria": "Sin manchas nuevas en 7 dias. Follaje verde en crecimiento nuevo.",
+      "cuando_escalar": "Si supera el 30% del follaje, aplicar azoxistrobina o difenoconazol."
+    }
+  },
+  "condiciones_salud": {
+    "sana": {
+      "descripcion": "La planta presenta buen estado fitosanitario. No se detectaron patologias.",
+      "recomendaciones": [
+        "Continuar con el plan de fertilizacion actual.",
+        "Mantener el riego regular evitando encharcamiento.",
+        "Revisar visualmente la planta cada semana.",
+        "Aplicar calda bordelesa preventiva al inicio de temporada de lluvias."
+      ]
+    },
+    "deficiencia_nutricional": {
+      "descripcion": "La planta muestra sintomas de deficiencia nutricional sin presencia de plaga activa.",
+      "sintomas": [
+        "Clorosis (amarillamiento): deficiencia de hierro, magnesio o nitrogeno",
+        "Hojas purpuras: deficiencia de fosforo",
+        "Puntas quemadas: exceso de sales o deficiencia de potasio"
+      ],
+      "recomendaciones": [
+        "Aplicar vermicomposta o composta madura al pie de la planta.",
+        "Sulfato de magnesio foliar (2g/L) si hay clorosis intervenal.",
+        "Revisar pH del suelo (ideal 6.0-7.0 para la mayoria de cultivos).",
+        "Evitar exceso de riego que lava los nutrientes del suelo."
+      ]
+    },
+    "estres_hidrico": {
+      "descripcion": "La planta muestra sintomas de falta o exceso de agua.",
+      "recomendaciones": [
+        "Si hay marchitamiento: regar en la manana evitando horas de calor.",
+        "Si hay amarillamiento con suelo humedo: mejorar drenaje.",
+        "Aplicar mulch (pajote) alrededor de la planta para retener humedad.",
+        "Establecer riego por goteo si es posible para mayor eficiencia."
+      ]
+    }
+  },
+  "cultivos_region": {
+    "limon": {
+      "nombre": "Limon Persa",
+      "temporada_riesgo": "Abril - Octubre (temporada de lluvias)",
+      "plagas_principales": ["pugon", "cochinilla_harinosa", "manchas_foliares_hongos"],
+      "tip_regional": "En la region del Papaloapan, los huertos de limon sufren mas de pugon en los brotes nuevos de mayo-junio. Revision semanal en esas fechas es clave."
+    },
+    "cana": {
+      "nombre": "Cana de Azucar",
+      "temporada_riesgo": "Julio - Octubre (lluvias intensas)",
+      "plagas_principales": ["mosca_pinta"],
+      "tip_regional": "La mosca pinta es el problema #1 de la cana en Veracruz y Oaxaca. El Ingenio Calipam tiene programa de control biologico con M. anisopliae que los productores afiliados pueden solicitar."
+    },
+    "pina": {
+      "nombre": "Pina (Ananas comosus)",
+      "temporada_riesgo": "Todo el ano, pico en sequia (Enero - Marzo)",
+      "plagas_principales": ["cochinilla_harinosa", "manchas_foliares_hongos"],
+      "tip_regional": "La cochinilla harinosa en pina ataca principalmente la base de las hojas y las raices superficiales. La inspeccion debe hacerse levantando las hojas basales."
+    }
+  }
+}

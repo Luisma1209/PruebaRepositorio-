@@ -1,0 +1,32 @@
+# ─────────────────────────────────────────────────────────
+# ARIS - Docker Compose (desarrollo local)
+# ─────────────────────────────────────────────────────────
+# Uso:
+#   docker-compose up --build
+# ─────────────────────────────────────────────────────────
+
+version: "3.9"
+
+services:
+  aris:
+    build: .
+    container_name: aris_bot
+    ports:
+      - "8080:8080"
+    volumes:
+      - ./uploads:/app/uploads    # Fotos recibidas (persistente)
+      - ./models:/app/models      # Modelos de IA (persistente)
+      - ./aris_local.db:/app/aris_local.db  # Base de datos SQLite
+    env_file:
+      - .env
+    command: python main.py --mode polling
+    restart: unless-stopped
+
+  # Opcional: pgAdmin para ver la BD de Supabase en produccion
+  # pgadmin:
+  #   image: dpage/pgadmin4
+  #   ports:
+  #     - "5050:80"
+  #   environment:
+  #     PGADMIN_DEFAULT_EMAIL: admin@aris.local
+  #     PGADMIN_DEFAULT_PASSWORD: aris2026

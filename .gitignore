@@ -1,0 +1,46 @@
+# Entorno virtual
+venv/
+env/
+.venv/
+
+# Variables de entorno (NUNCA subir a GitHub)
+.env
+
+# Base de datos local
+*.db
+*.sqlite3
+
+# Modelo de IA entrenado (muy grande para Git, usar Git LFS o subir a Drive)
+models/*.pt
+models/*.onnx
+
+# Fotos de diagnóstico (datos de usuarios, privados)
+uploads/
+
+# Archivos de entrenamiento YOLO
+runs/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+
+# Logs
+logs/
+*.log
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# macOS
+.DS_Store
+
+# Docker
+.dockerignore
